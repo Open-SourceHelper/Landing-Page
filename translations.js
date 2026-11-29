@@ -162,7 +162,7 @@ window.KINEMO_TRANSLATIONS = {
         "privacy.collectedData.item6": "Datos técnicos de sesión para validar y revocar el acceso. La versión actual no recopila pagos ni suscripciones.",
         "privacy.security.text": "La aplicación publicada utiliza HTTPS, contraseñas protegidas con BCrypt y sesiones JWT revocables. Cada consulta comprueba las autorizaciones sobre el perfil infantil. Los datos se almacenan en PostgreSQL de Render. El registro no verifica el buzón de correo ni acredita la profesión del usuario. Cada persona debe proteger su contraseña.",
         "privacy.cookies.text": "La aplicación guarda el token de sesión en sessionStorage y lo elimina al cerrar sesión. La preferencia de idioma se guarda en localStorage. No se guardan contraseñas en el navegador.",
-        "privacy.rights.contact": "Las solicitudes de rectificación o eliminación se gestionan contactando al equipo. La interfaz actual no incluye eliminación de cuentas ni edición del perfil personal.",
+        "privacy.rights.contact": "Puedes actualizar tus nombres, apellidos y teléfono desde Mi perfil. Las solicitudes de eliminación y otras rectificaciones se gestionan contactando al equipo; la interfaz no incluye eliminación de cuentas.",
         "privacy.meta.title": "Privacidad y datos · Kinemo",
         "privacy.meta.description": "Información de privacidad de la versión académica de Kinemo con cuentas IAM."
     },
@@ -328,7 +328,7 @@ window.KINEMO_TRANSLATIONS = {
         "privacy.collectedData.item6": "Technical session data used to validate and revoke access. The current version does not collect payments or subscriptions.",
         "privacy.security.text": "The deployed application uses HTTPS, BCrypt password hashes and revocable JWT sessions. Requests check child-profile permissions. Records are stored in Render PostgreSQL. Registration does not verify email ownership or professional credentials. Each person must protect their password.",
         "privacy.cookies.text": "The application stores the session token in sessionStorage and removes it on sign-out. Language preferences use localStorage. Passwords are not stored in the browser.",
-        "privacy.rights.contact": "Contact the team to request corrections or deletion. The current interface does not include account deletion or personal-profile editing.",
+        "privacy.rights.contact": "You can update your first name, last name and phone in My profile. Contact the team for deletion or other corrections; account deletion is not available in the interface.",
         "privacy.meta.title": "Privacy and data · Kinemo",
         "privacy.meta.description": "Privacy information for the academic Kinemo version with IAM accounts."
     }
