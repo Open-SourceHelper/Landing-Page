@@ -1,47 +1,17 @@
 # Kinemo — Landing Page
 
-Landing informativa independiente de la aplicación Kinemo, iniciativa de NeuroSync.
+Landing de NeuroSync para la versión con cuentas IAM de Kinemo.
 
-## Estructura
-- `index.html`: contenido, navegación y footer.
-- `terms.html`: términos y condiciones.
-- `styles.css`: estilos adaptables a escritorio y móvil.
-- `script.js`: menú móvil.
-- `translations.js`: textos en español e inglés.
-- `i18n.js`: cambio de idioma (ES / EN).
+- Publicada: https://open-sourcehelper.github.io/Landing-Page/
+- Iniciar sesión: https://frontend-application-1.onrender.com/login
+- Crear cuenta: https://frontend-application-1.onrender.com/register
 
-## Enlaces
-- Landing page: https://open-sourcehelper.github.io/Landing-Page/
-- Aplicación web: https://frontend-application-1.onrender.com
+La familia registra al niño e invita a cuidadores o autoriza a psicólogos. Las cuentas nuevas no reciben datos de ejemplo. La landing representa el flujo de autorizaciones mediante HTML/CSS; no presenta la captura de la antigua demo como aplicación vigente.
 
-Los call-to-action de cada segmento llevan a su vista en la aplicación:
+## Alcance actual
 
-| Segmento | Vista |
-|---|---|
-| Padres y madres | `/child-profile` |
-| Familiares y cuidadores | `/routine-activity/routines` |
-| Psicólogos | `/clinical-guidance` |
-| Planes | `/subscription-payment/plans` |
+Cinco bounded contexts: IAM, perfil infantil y red de cuidado, alertas, orientaciones y rutinas, e historial de episodios. Los planes y pagos pertenecen al prototipo anterior y no están habilitados. La pulsera es simulada; las notificaciones son internas.
 
-## Desarrollo
-Abre `index.html` en el navegador. No requiere instalar paquetes ni iniciar un backend.
+## Desarrollo y publicación
 
-## Publicación en GitHub Pages
-En el repositorio, entra a **Settings → Pages → Build and deployment**, selecciona **Deploy from a branch**, la rama `main` y la carpeta `/ (root)`, y guarda.
-
-## Internacionalización (i18n)
-La landing está disponible en español e inglés. El botón **ES / EN** de la cabecera cambia el idioma; la elección se guarda en el navegador y, en la primera visita, se usa inglés si el navegador está en inglés.
-
-- El contenido en español está escrito directamente en el HTML.
-- Cada texto traducible tiene un atributo `data-i18n="clave"` (o `data-i18n-aria` para `aria-label`).
-- Para agregar o cambiar un texto, edita la misma clave en `es` y `en` dentro de `translations.js`.
-
-## GitFlow
-- `main`: versión publicada en GitHub Pages.
-- `develop`: integración de cambios.
-- `feature/<nombre>`: nuevas funcionalidades, se integran a `develop`.
-
-## Diseño de referencia
-https://www.figma.com/design/vt1v9OvUphIXLI6A9MGjKd/
-
-Proyecto académico — UPC, 2026.
+HTML/CSS/JavaScript sin dependencias de compilación. `translations.js` mantiene español e inglés y `i18n.js` aplica la selección. `main` publica GitHub Pages y `develop` integra los cambios. Los botones llevan al registro o a rutas disponibles después de iniciar sesión; no hay accesos a planes.

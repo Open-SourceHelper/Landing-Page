@@ -1133,3 +1133,13 @@ body[data-page="home"] .closing { background: linear-gradient(120deg, #49257c, #
     .hero-visual.product-preview { border-radius: 18px; }
     .product-preview figcaption { font-size: .78rem; }
 }
+
+/* Current account-based care network; no legacy demo screenshot. */
+.network-preview { padding: clamp(20px, 3vw, 36px); }
+.network-preview h2 { margin: 0 0 24px; font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.network-role { display: flex; align-items: center; gap: 16px; padding: 18px; margin: 12px 0; background: #fff; border: 1px solid #e3d8ed; border-radius: 16px; }
+.network-role > span { display: grid; place-items: center; flex: 0 0 42px; height: 42px; border-radius: 50%; background: #eee4f7; color: #583080; font-weight: 800; }
+.network-role:nth-of-type(2) > span { background: #e1f2ea; color: #245f49; }
+.network-role h3 { margin: 0 0 4px; font-size: 1.05rem; }
+.network-role p { margin: 0; color: #51435f; line-height: 1.5; }
+.plans .price { font-size: 1rem; font-weight: 600; }

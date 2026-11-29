@@ -69,17 +69,9 @@
         Privacidad y datos personales
     </h1>
 
-    <p class="legal-updated" data-i18n="privacy.updated">
-        Última actualización: 9 de octubre de 2026
-    </p>
+    <p class="legal-updated" data-i18n="privacy.updated">Última actualización: 28 de noviembre de 2026</p>
 
-    <p class="legal-note" data-i18n="privacy.note">
-        Kinemo es un proyecto académico desarrollado por el equipo
-        NeuroSync en la Universidad Peruana de Ciencias Aplicadas
-        (UPC). Esta política describe el tratamiento previsto
-        de la información dentro de la plataforma y deberá
-        actualizarse conforme a sus funcionalidades reales.
-    </p>
+    <p class="legal-note" data-i18n="privacy.note">Kinemo es un proyecto académico de NeuroSync en la UPC. Esta página describe las funciones de la versión actual con IAM. Para las evaluaciones utilicen datos ficticios.</p>
 
     <nav class="legal-toc"
          aria-label="Contenido del documento"
@@ -161,10 +153,7 @@
                 incorporados por los cuidadores.
             </li>
 
-            <li data-i18n="privacy.collectedData.item6">
-                Información relacionada con planes
-                y suscripciones simuladas.
-            </li>
+            <li data-i18n="privacy.collectedData.item6">Datos técnicos de sesión para validar y revocar el acceso. La versión actual no recopila pagos ni suscripciones.</li>
         </ul>
     </section>
 
@@ -260,22 +249,7 @@
             6. Seguridad de la información
         </h2>
 
-        <p data-i18n="privacy.security.text">
-            La protección de los datos personales
-            es una consideración fundamental
-            en el desarrollo de Kinemo.
-
-            La plataforma debe incorporar
-            mecanismos adecuados de autenticación,
-            control de acceso y protección
-            de la información almacenada.
-
-            Asimismo, los usuarios son responsables
-            de mantener la confidencialidad
-            de sus credenciales y de evitar
-            compartir información personal
-            con personas no autorizadas.
-        </p>
+        <p data-i18n="privacy.security.text">La aplicación publicada utiliza HTTPS, contraseñas protegidas con BCrypt y sesiones JWT revocables. Cada consulta comprueba las autorizaciones sobre el perfil infantil. Los datos se almacenan en PostgreSQL de Render. El registro no verifica el buzón de correo ni acredita la profesión del usuario. Cada persona debe proteger su contraseña.</p>
     </section>
 
     <section id="user-rights">
@@ -317,11 +291,7 @@
             </li>
         </ul>
 
-        <p data-i18n="privacy.rights.contact">
-            Para consultas relacionadas con
-            estos derechos, puedes comunicarte
-            mediante nuestro correo de contacto.
-        </p>
+        <p data-i18n="privacy.rights.contact">Las solicitudes de rectificación o eliminación se gestionan contactando al equipo. La interfaz actual no incluye eliminación de cuentas ni edición del perfil personal.</p>
     </section>
 
     <section id="data-retention">
@@ -348,19 +318,7 @@
             9. Cookies y tecnologías similares
         </h2>
 
-        <p data-i18n="privacy.cookies.text">
-            Kinemo puede utilizar tecnologías
-            de almacenamiento local necesarias
-            para determinadas funcionalidades,
-            como recordar preferencias de idioma
-            o mantener configuraciones de usuario.
-
-            Cualquier uso adicional de cookies
-            o herramientas de seguimiento deberá
-            ser informado de manera transparente
-            y contar con la autorización
-            correspondiente cuando sea necesaria.
-        </p>
+        <p data-i18n="privacy.cookies.text">La aplicación guarda el token de sesión en sessionStorage y lo elimina al cerrar sesión. La preferencia de idioma se guarda en localStorage. No se guardan contraseñas en el navegador.</p>
     </section>
 
     <section id="legislation">
