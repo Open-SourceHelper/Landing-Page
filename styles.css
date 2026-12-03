@@ -1226,3 +1226,20 @@ body[data-page="home"] .closing { background: linear-gradient(120deg, #49257c, #
 .team-card--gabriel .team-portrait { background: var(--white); }
 
 .product-overview video { display: block; width: min(100%, 860px); aspect-ratio: 16 / 9; background: #25183c; border-radius: 16px; margin-top: 24px; }
+
+/* Wearable concept and embedded presentation videos */
+.wearable { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,5vw,70px); align-items:center; }
+.wearable-visual { margin:0; background:#f6f0fb; border:1px solid #e5dbef; border-radius:24px; overflow:hidden; }
+.wearable-visual img { display:block; width:100%; height:auto; }
+.wearable-visual figcaption { padding:0 20px 20px; text-align:center; font-size:.84rem; color:var(--muted); }
+.wearable-copy .section-intro { margin-bottom:20px; }
+.wearable-steps { padding-left:22px; line-height:1.65; }
+.wearable-steps li { margin:10px 0; padding-left:4px; }
+.wearable-steps li::marker { color:var(--purple); }
+.wearable-note { padding:16px 20px; border-left:3px solid var(--purple); background:#f8f3fc; border-radius:0 12px 12px 0; line-height:1.6; font-size:.9rem; }
+.video-frame { width:min(100%, 860px); aspect-ratio:16/9; background:#25183c; border-radius:16px; overflow:hidden; margin-top:24px; }
+.video-frame iframe { display:block; width:100%; height:100%; border:0; }
+.video-link { margin-top:12px; font-size:.9rem; }
+.team-video { margin-top:52px; }
+.team-video h3 { font-size:clamp(1.5rem,3vw,2.2rem); margin:10px 0; }
+@media(max-width:760px){.wearable{grid-template-columns:1fr}.wearable-visual{max-width:560px}.team-video{margin-top:36px}}

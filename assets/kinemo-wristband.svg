@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-label="Kinemo wristband concept illustration">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f9f5ff"/><stop offset="1" stop-color="#e4d7f5"/></linearGradient><linearGradient id="band" x2="1" y2="1"><stop stop-color="#b79ae5"/><stop offset=".5" stop-color="#906bc4"/><stop offset="1" stop-color="#68429b"/></linearGradient><linearGradient id="case" x2="1" y2="1"><stop stop-color="#e1cef8"/><stop offset=".45" stop-color="#a985d5"/><stop offset="1" stop-color="#7850a9"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#392653"/><stop offset="1" stop-color="#21162f"/></linearGradient><filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="17"/></filter></defs>
+<rect width="720" height="520" fill="url(#bg)"/><circle cx="360" cy="246" r="192" fill="#fff" opacity=".36"/><circle cx="360" cy="246" r="165" fill="none" stroke="#fff" stroke-width="2" opacity=".8"/>
+<ellipse cx="362" cy="432" rx="155" ry="24" fill="#57347f" opacity=".19" filter="url(#shadow)"/>
+<g transform="rotate(-17 360 260)">
+<rect x="296" y="41" width="128" height="439" rx="63" fill="url(#band)" stroke="#8462b4" stroke-width="3"/>
+<path d="M315 104 Q315 64 351 58" fill="none" stroke="#e3cef8" stroke-width="5" opacity=".5" stroke-linecap="round"/>
+<g fill="#61418e" opacity=".65"><circle cx="360" cy="398" r="5"/><circle cx="360" cy="420" r="5"/><circle cx="360" cy="442" r="5"/></g>
+<rect x="269" y="152" width="182" height="215" rx="47" fill="url(#case)" stroke="#9270be" stroke-width="3"/>
+<rect x="279" y="162" width="162" height="195" rx="38" fill="url(#screen)"/><path d="M292 205 Q292 177 322 175" fill="none" stroke="#fff" opacity=".16" stroke-width="3" stroke-linecap="round"/>
+<rect x="450" y="225" width="8" height="32" rx="4" fill="#7954aa"/>
+<circle cx="360" cy="242" r="39" fill="#9c73d8" opacity=".2"/>
+<path d="M360 261 C352 254 336 242 336 231 C336 216 353 213 360 226 C368 213 384 216 384 231 C384 242 368 254 360 261Z" fill="#d6bcff"/>
+<path d="M333 242 H347 L353 234 L361 249 L369 239 H387" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="360" y="301" text-anchor="middle" font-size="22" font-weight="700" font-family="Arial,sans-serif" fill="#fff">kinemo<tspan fill="#d6bcff">.</tspan></text>
+<rect x="339" y="326" width="42" height="4" rx="2" fill="#bca0e8" opacity=".7"/>
+</g><g fill="none" stroke="#a58acb" stroke-width="2" opacity=".65"><path d="M484 133 Q523 149 538 189"/><path d="M496 117 Q546 139 562 180"/><path d="M231 346 Q199 325 189 292"/><path d="M217 361 Q174 333 164 302"/></g>
+</svg>
