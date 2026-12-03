@@ -1224,3 +1224,5 @@ body[data-page="home"] .closing { background: linear-gradient(120deg, #49257c, #
 }
 
 .team-card--gabriel .team-portrait { background: var(--white); }
+
+.product-overview video { display: block; width: min(100%, 860px); aspect-ratio: 16 / 9; background: #25183c; border-radius: 16px; margin-top: 24px; }

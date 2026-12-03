@@ -3,12 +3,12 @@
  *
  * - Spanish is the default content written in the HTML.
  * - The selected language is stored in localStorage and restored on the next visit.
- * - On the first visit, English is used when the browser language is English.
+ * - English is the initial language; an explicit Spanish preference is preserved.
  */
 (function () {
     const STORAGE_KEY = 'kinemo-language';
     const SUPPORTED_LANGUAGES = ['es', 'en'];
-    const DEFAULT_LANGUAGE = 'es';
+    const DEFAULT_LANGUAGE = 'en';
     const translations = window.KINEMO_TRANSLATIONS || {};
 
     let currentLanguage = DEFAULT_LANGUAGE;
@@ -32,8 +32,7 @@
     const detectLanguage = () => {
         const stored = readStoredLanguage();
         if (SUPPORTED_LANGUAGES.includes(stored)) return stored;
-        const browserLanguage = (navigator.language || DEFAULT_LANGUAGE).toLowerCase();
-        return browserLanguage.startsWith('en') ? 'en' : DEFAULT_LANGUAGE;
+        return DEFAULT_LANGUAGE;
     };
 
     const translate = (key) => {

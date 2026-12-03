@@ -1,6 +1,10 @@
 /** Spanish and English content for the current IAM application. */
 window.KINEMO_TRANSLATIONS = {
     "es": {
+        "product.video.label": "ABOUT THE PRODUCT",
+        "product.video.title": "Mira el video de Kinemo",
+        "product.video.intro": "Conoce cómo familias, cuidadores y psicólogos coordinan el cuidado con Kinemo.",
+        "product.video.aria": "Video de presentación de Kinemo",
         "skip": "Ir al contenido",
         "nav.solution": "La solución",
         "nav.audience": "Para quién",
@@ -172,6 +176,10 @@ window.KINEMO_TRANSLATIONS = {
         "team.role": "Ingeniero de software"
     },
     "en": {
+        "product.video.label": "ABOUT THE PRODUCT",
+        "product.video.title": "Watch the Kinemo video",
+        "product.video.intro": "See how families, caregivers and psychologists coordinate care with Kinemo.",
+        "product.video.aria": "Kinemo product video",
         "skip": "Skip to content",
         "nav.solution": "The solution",
         "nav.audience": "Who it is for",
