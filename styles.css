@@ -1381,3 +1381,49 @@ body[data-page="home"] .closing {
     .network-preview .eyebrow { font-size: .62rem; }
     .team-portrait { max-width: 100%; }
 }
+
+body[data-page="home"] .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding-block: clamp(20px, 3vw, 42px);
+}
+.hero-copy {
+    padding: clamp(30px, 4vw, 64px);
+    border-radius: 26px;
+    background: linear-gradient(90deg, #fcfaf7 3%, #fcfaf7f5 34%, #fcfaf7df 45%, transparent 68%),
+        url("assets/kinemo-play.webp") center 32% / cover;
+    border: 1px solid #e5dbd2;
+}
+.hero-copy > * { max-width: 48%; }
+.hero-copy .small-note { max-width: min(46ch, 48%); }
+
+@media (min-width: 761px) {
+    .network-preview {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .network-preview > .eyebrow, .network-preview h2 { grid-column: 1 / -1; margin: 0; }
+    .network-role { align-items: flex-start; margin: 0; }
+    .network-role + .network-role::before { display: none; }
+}
+
+@media (max-width: 760px) {
+    .hero-copy {
+        padding: clamp(200px, 50vw, 350px) 20px 24px;
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        background: #fcfaf7;
+    }
+    .hero-copy::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        inset: 0 0 auto;
+        height: clamp(200px, 50vw, 350px);
+        background: linear-gradient(to bottom, transparent 65%, #fcfaf7),
+            url("assets/kinemo-play.webp") center 25% / cover;
+    }
+    .hero-copy > *, .hero-copy .small-note { max-width: 100%; }
+}
