@@ -164,7 +164,12 @@ window.KINEMO_TRANSLATIONS = {
         "privacy.cookies.text": "La aplicación guarda el token de sesión en sessionStorage y lo elimina al cerrar sesión. La preferencia de idioma se guarda en localStorage. No se guardan contraseñas en el navegador.",
         "privacy.rights.contact": "Puedes actualizar tus nombres, apellidos y teléfono desde Mi perfil. Las solicitudes de eliminación y otras rectificaciones se gestionan contactando al equipo; la interfaz no incluye eliminación de cuentas.",
         "privacy.meta.title": "Privacidad y datos · Kinemo",
-        "privacy.meta.description": "Información de privacidad de la versión académica de Kinemo con cuentas IAM."
+        "privacy.meta.description": "Información de privacidad de la versión académica de Kinemo con cuentas IAM.",
+        "nav.team": "Nuestro equipo",
+        "team.eyebrow": "EL EQUIPO DETRÁS DE KINEMO",
+        "team.title": "Nuestro equipo",
+        "team.intro": "Somos NeuroSync, el equipo creador de Kinemo. Desarrollamos tecnología para facilitar la coordinación del cuidado y el acompañamiento de las familias.",
+        "team.role": "Ingeniero de software"
     },
     "en": {
         "skip": "Skip to content",
@@ -330,6 +335,11 @@ window.KINEMO_TRANSLATIONS = {
         "privacy.cookies.text": "The application stores the session token in sessionStorage and removes it on sign-out. Language preferences use localStorage. Passwords are not stored in the browser.",
         "privacy.rights.contact": "You can update your first name, last name and phone in My profile. Contact the team for deletion or other corrections; account deletion is not available in the interface.",
         "privacy.meta.title": "Privacy and data · Kinemo",
-        "privacy.meta.description": "Privacy information for the academic Kinemo version with IAM accounts."
+        "privacy.meta.description": "Privacy information for the academic Kinemo version with IAM accounts.",
+        "nav.team": "Our team",
+        "team.eyebrow": "THE TEAM BEHIND KINEMO",
+        "team.title": "Our team",
+        "team.intro": "We are NeuroSync, the team behind Kinemo. We develop technology to support care coordination and help families stay connected.",
+        "team.role": "Software engineer"
     }
 };
